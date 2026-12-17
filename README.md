@@ -4,7 +4,7 @@ I build web applications and REST APIs with C# and ASP.NET Core. My work spans t
 
 ## Selected work
 
-**[Student Records API](https://github.com/FernandoFFN/student-records-api)**  
+**[Student Records API](https://github.com/FernandoFaustinoF/student-records-api)**  
 An educational ASP.NET Core project that follows a student record from an HTTP request through a service interface to SQL Server. It includes a name search, Entity Framework Core migrations and an interactive Swagger UI.
 
 **SaaS product · In development**  
